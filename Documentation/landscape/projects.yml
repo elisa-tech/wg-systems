@@ -23,7 +23,21 @@ categories:
                 - name: Qualification evidence
                   url: https://www.tuvsud.com/en/customer-hub/ps-cert/?q=Z10+123030+0001
       - name: Supply Chain
-        items: []
+        items:
+          - name: Cregit
+            description: Tool for generating web views of source code history and contributor provenance.
+            homepage_url: https://github.com/cregit/cregit
+            repo_url: https://github.com/cregit/cregit
+            logo: cregit.svg
+      - name: Testing and Analysis
+        items:
+          - name: stress-ng
+            description: Stress-testing tool that exercises computer hardware and operating system interfaces to expose issues.
+            homepage_url: https://github.com/stress-ng/stress-ng
+            repo_url: https://github.com/stress-ng/stress-ng
+            additional_repos:
+              - repo_url: https://github.com/ColinIanKing/stress-ng
+            logo: stress-ng.svg
   - name: Operating Systems
     subcategories:
       - name: Real-time
@@ -34,6 +48,17 @@ categories:
             homepage_url: https://www.zephyrproject.org/
             repo_url: https://github.com/zephyrproject-rtos/zephyr
             logo: Zephyr_color-10.svg
+          - name: RTEMS
+            project: upstream-qualification-support
+            description: Open-source real-time operating system for embedded systems, with pre-qualification evidence for selected space applications and hardware.
+            homepage_url: https://www.rtems.org/
+            repo_url: https://gitlab.rtems.org/rtems/rtos/rtems
+            logo: placeholder.svg
+            extra:
+              summary_tags: Aerospace, ECSS
+              other_links:
+                - name: ESA RTEMS Qualification Data Package
+                  url: https://rtems-qual.io.esa.int/
           - name: Eclipse ThreadX
             project: safety-certified
             description: Advanced real-time operating system designed for deeply embedded applications.
@@ -121,6 +146,23 @@ categories:
               - repo_url: https://github.com/ros-safety/safety_working_group
               - repo_url: https://github.com/ros-safety
             logo: project-ros2.svg
+      - name: Aerospace
+        items:
+          - name: NASA Core Flight System (cFS)
+            description: Reusable flight software framework for spacecraft and embedded systems.
+            homepage_url: https://github.com/nasa/cFS
+            repo_url: https://github.com/nasa/cFS
+            logo: placeholder.svg
+          - name: F Prime
+            description: Component-driven framework for developing spaceflight and other embedded software applications.
+            homepage_url: https://fprime.jpl.nasa.gov/
+            repo_url: https://github.com/nasa/fprime
+            logo: placeholder.svg
+          - name: PX4
+            description: Open-source autopilot software for drones and other autonomous vehicles.
+            homepage_url: https://px4.io/
+            repo_url: https://github.com/PX4/PX4-Autopilot
+            logo: placeholder.svg
 
   - name: Organization (Lifecycle Support)
     subcategories:

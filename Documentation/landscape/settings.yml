@@ -51,7 +51,11 @@ header:
   links:
     github: https://github.com/elisa-tech/wg-systems
   logo: hosted_logos/elisa-landscape-header.svg
-  motd: Open-source building blocks for safe and reliable systems
+  motd: >-
+    The ELISA Landscape maps open-source projects, standards, and events relevant to building safe, reliable, and maintainable systems. 
+    It is intended as a navigable ecosystem map, not as an endorsement or certification of the listed projects.
+    [Suggest a new entry](https://github.com/elisa-tech/wg-systems/issues/new?title=New%20landscape%20entry)
+    or [suggest an update](https://github.com/elisa-tech/wg-systems/issues/new?title=Update%20landscape%20entry).
 footer:
   links:
     homepage: https://elisa.tech/
