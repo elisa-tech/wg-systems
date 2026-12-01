@@ -26,11 +26,13 @@ categories:
         count only entries carrying one of the project maturity labels; they do
         not count every landscape entry. Repository statistics are based on
         configured repository links and are not a one-to-one count of entries.
-      - Stats may include information automatically retrieved from GitHub. The
-        ELISA Systems Working Group does not actively review, verify, or maintain
-        these statistics and cannot guarantee their accuracy, completeness, or
-        timeliness. They may be unavailable or outdated if the underlying data or
-        external services change.
+      - Repository metadata and statistics are automatically retrieved from
+        GitHub, not GitLab. GitLab repository links may display a `repo not found`
+        badge even when the repository exists. The ELISA Systems Working Group
+        does not actively review, verify, or maintain these statistics and
+        cannot guarantee their accuracy, completeness, or timeliness. They may
+        be unavailable or outdated if the underlying data or external services
+        change.
   - category: How to read the safety labels
     keywords: []
     content: |
