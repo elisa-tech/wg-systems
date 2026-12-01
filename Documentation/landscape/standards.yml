@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/cncf/landscape2/refs/heads/main/docs/config/schema/data.schema.json
 
 categories:
-  - name: Standards
+  - name: Safety Integrity
     subcategories:
-      - name: Safety Integrity
+      - name: General
         items:
           - name: IEC 61508
             description: >-
@@ -15,6 +15,8 @@ categories:
               summary_tags: Industrial, Safety Integrity, Safety lifecycle
               specification: true
             logo: standards-iec-61508.svg
+      - name: Automotive
+        items:
           - name: ISO 26262
             description: >-
               Functional safety standard series for safety-related
@@ -25,7 +27,31 @@ categories:
               summary_tags: Automotive, Safety Integrity, E/E systems
               specification: true
             logo: standards-iso-26262.svg
-      - name: Quality Management
+      - name: Medical Devices
+        items:
+          - name: IEC 62304
+            description: >-
+              International standard defining life cycle processes for the
+              development and maintenance of medical device software.
+            homepage_url: https://webstore.iec.ch/en/publication/22794
+            extra:
+              summary_tags: Medical devices, Software development, Safety lifecycle
+              specification: true
+            logo: standards-iec-62304.svg
+      - name: Railways
+        items:
+          - name: EN 50128
+            description: >-
+              European standard for software used in railway control and
+              protection systems. Superseded by EN 50716:2023.
+            homepage_url: https://knowledge.bsigroup.com/products/railway-applications-communication-signalling-and-processing-systems-software-for-railway-control-and-protection-systems-1
+            extra:
+              summary_tags: Railway, Software development, Safety lifecycle
+              specification: true
+            logo: standards-en-50128.svg
+  - name: Quality Management
+    subcategories:
+      - name: Standards
         items:
           - name: ISO 9001
             description: >-
@@ -43,6 +69,8 @@ categories:
               summary_tags: Medical devices, Quality management, Regulatory compliance
               specification: true
             logo: standards-iso-13485.svg
+      - name: Frameworks
+        items:
           - name: ASPICE 4.0
             description: >-
               Automotive SPICE (Software Process Improvement and Capability Determination) is a framework for assessing and improving software development processes in the automotive industry.

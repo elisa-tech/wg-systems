@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/cncf/landscape2/refs/heads/main/docs/config/schema/settings.schema.json
 
-foundation: ELISA Systems
+foundation: ELISA Categorized
 url: http://localhost:8000
 description: Open-source technologies for safe and reliable systems.
 grid_items_size: medium
@@ -29,7 +29,8 @@ groups:
   - name: Standards
     alias: standards
     categories:
-      - Standards
+      - Safety Integrity
+      - Quality Management
       - Supply Chain Integrity
   - name: Events
     alias: events

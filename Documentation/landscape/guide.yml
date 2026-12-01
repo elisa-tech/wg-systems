@@ -16,10 +16,12 @@ categories:
         - `Projects` includes frameworks and middleware, operating systems and
           virtualization, development tools, and organizations or initiatives
           supporting the systems lifecycle.
-        - `Standards` includes standards and supply-chain integrity or continuous
-          assurance resources.
+        - `Standards` includes safety integrity, quality management, and
+          supply-chain integrity or continuous assurance resources.
         - `Events` includes functional-safety events, open-source events, and
           industry fairs or exhibitions.
+      - For projects marked `Commercial Support` under **Summary → Tags**, a
+        link to the commercial offering may be available below the description.
       - The Stats section is provided by Landscape2. Project and maturity totals
         count only entries carrying one of the project maturity labels; they do
         not count every landscape entry. Repository statistics are based on
@@ -29,7 +31,7 @@ categories:
         these statistics and cannot guarantee their accuracy, completeness, or
         timeliness. They may be unavailable or outdated if the underlying data or
         external services change.
-  - category: How to read project maturity
+  - category: How to read the safety labels
     keywords: []
     content: |
       - `safety-certified` and `safety-qualified` apply only to the product,
@@ -44,5 +46,13 @@ categories:
       - `safety-review-needed` means further safety review has been identified
         as necessary. It is not a statement that the project is unsafe or
         unqualified.
+      - `deprecated` indicates that the entry is no longer actively maintained 
+         or recommended for use.
       - An entry without a maturity label has not been assessed for a status in
         this landscape.
+      
+      Terminology:
+      - **Qualification** provides evidence that a tool or component is suitable
+        for a specific intended use under defined conditions. 
+      - **Certification** is a formal statement by an independent body that
+        an assessed item meets specified requirements.

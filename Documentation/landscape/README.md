@@ -60,7 +60,8 @@ python3 build.py --settings-file build/settings-pages.yml
 - `standards.yml` and `events.yml` contain standards and events.
 - Each listed item needs a homepage URL and an SVG logo in `hosted_logos/`.
 - `placeholder.svg` is a temporary neutral mark; replace it with each project's
-  approved logo as those assets are collected. `LLVM.svg` is already available.
+  approved logo as those assets are collected. Some project-specific text tiles
+  are also placeholders rather than official logos.
 - `settings.yml` controls the landscape identity and display, while `guide.yml`
   provides the introduction shown by Landscape2.
 
