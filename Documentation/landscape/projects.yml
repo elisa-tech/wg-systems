@@ -72,13 +72,13 @@ categories:
             project: safety-certified
             description: >-
               Advanced real-time operating system designed for deeply embedded applications. 
-              📜 Certificates: SGS-TÜV Saar; FS/71/220/24/1532, FS/71/220/24/1533,  FS/71/220/24/1534, FS/71/220/24/1535, FS/71/220/24/1536
+              📜 Certificates: SGS-TÜV Saar; FS/71/220/24/1532, FS/71/220/24/1533,  FS/71/220/24/1534, FS/71/220/24/1535, FS/71/220/24/1536 (search provided in evidence link below)
             homepage_url: https://github.com/eclipse-threadx/threadx
             repo_url: https://github.com/eclipse-threadx/threadx
             logo: project-eclipse-threadx.svg
             extra:
               other_links:
-                - name: Certification evidence search "Eclipse"
+                - name: Certification evidence
                   url: https://sgs-tuev-saar.com/en/trainings-certifications/certifications/certificate-database/products-processes?tx_t3tstuevsaar_showcertificatetuevsaar%5Baction%5D=search&tx_t3tstuevsaar_showcertificatetuevsaar%5Bcontroller%5D=Frontend%5CCertificateZert&cHash=9573cf926cdcbefb771e1f7a44b7f208
               summary_tags: ISO 26262, IEC 61508, IEC 62304, EN 50128
           - name: seL4
